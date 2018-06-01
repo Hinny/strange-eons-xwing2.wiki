@@ -16,9 +16,9 @@ If you only want to get started creating new X-wing cards, just follow these ste
 1. Open Xwing2.seext with Strange Eons 3 and follow the instructions
 
 ### Developing the Plug-in
-If you want to modify the plug-in or add features that is not currently supported, go to [Developing the X‐wing Plug‐in](https://github.com/Hinny/strange-eons-xwing2/wiki/Developing-the-X‐wing-Plug‐in).
+If you want to modify the plug-in or add features that is not currently supported, go to [Developing the Plug‐in](https://github.com/Hinny/strange-eons-xwing2/wiki/Developing-the-Plug‐in).
 
 If you add features that might be of interest to the wider community, please consider contributing to this plug-in (see below)
 
 ### Want to Help Out?
-Go to [Helping out with the X‐wing Plug‐in](https://github.com/Hinny/strange-eons-xwing2/wiki/Helping-out-with-the-X‐wing-Plug‐in).
+Go to [Helping out with the Plug‐in](https://github.com/Hinny/strange-eons-xwing2/wiki/Helping-out-with-the-Plug‐in).
