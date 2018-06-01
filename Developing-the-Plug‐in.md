@@ -13,7 +13,7 @@
 Here you will find much info for developing the plug-in:
 http://basement.cgjennings.ca/Developer+Manual
 
-Also you can send a question to my e-mail (or other means) or ask questions on the Strange Eons forums (found [here](http://basement.cgjennings.ca/forums))
+Also you can send a question to my [e-mail](mailto:henning.roos@gmail.com) (or other means) or ask questions on the Strange Eons forums (found [here](http://basement.cgjennings.ca/forums))
 
 ### Common Pitfalls
 If you have another version of the Xwing2 plug-in installed in SE3, you must first uninstall that version and restart SE3, before you can test any changes in the project. Otherwise the installed version will interfere with your project.
