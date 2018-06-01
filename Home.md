@@ -7,12 +7,12 @@ Create custom content for Star Wars: X-wing 2nd Edition by FFG.
 ### What is Strange Eons and What is X-wing?
 Strange Eons 3, or SE3 for short, is a tool for creating custom cards or cardboard components for your favorite tabletop games. To use strange eons for a specific game you need a plug-in for that game. There are several plug-ins out there already and you can also create your own plug-in. This repository is an open source project of a Strange Eons plug-in for the popular Star Wars: X-wing Second Edition by Fantasy Flight Games (FFG).
 
-##### Strange Eons 3
+#### Strange Eons 3
 [[/images/se3.png|Strange Eons 3]]
 
 For more information about SE3, visit http://cgjennings.ca/eons/.
 
-##### X-wing
+#### X-wing
 [[/images/xwing.jpg|Star Wars: X-wing]]
 
 For more information about X-wing Second Edition, visit https://www.fantasyflightgames.com/en/products/x-wing-second-edition/.
