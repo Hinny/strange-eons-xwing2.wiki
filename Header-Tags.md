@@ -3,7 +3,7 @@ These tags can be used in ability texts for components. Just write the tag inclu
 ## Header Tags
 | Tag              | Icon        |
 | ---------------- |-------------|
-| \<attack\>       | [[/images/se3.png|Strange Eons 3]]|
+| \<attack\>       | [[/images/se3.png]]|
 | \<attack-focus\> | x |
 | \<attack-lock\>  | x |
 | \<action\>       | x |
