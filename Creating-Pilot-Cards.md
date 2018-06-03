@@ -4,7 +4,9 @@ The Pilot Card component will let you create your own pilot cards, including int
 When you write special pilot abilities (or custom ship abilities) you can use a number or special tags in order to insert x-wing icons or special header phrases. Click the links below to explore the different special tags that are supported in this plug-in.
 
 [Icon tags](https://github.com/Hinny/strange-eons-xwing2/wiki/Icon-Tags)
+
 [Ship tags](https://github.com/Hinny/strange-eons-xwing2/wiki/Ship-Tags)
+
 [Header tags](https://github.com/Hinny/strange-eons-xwing2/wiki/Header-Tags)
 
 ## Creating Custom Ships
