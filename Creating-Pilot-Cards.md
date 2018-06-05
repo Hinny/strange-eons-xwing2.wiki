@@ -1,7 +1,7 @@
 The Pilot Card component will let you create your own pilot cards, including introducing new characters and their abilities, creating new ship types and even new factions!
 
 ## Special Tags in Ability Texts
-When you write special pilot abilities (or custom ship abilities) you can use a number or special tags in order to insert x-wing icons or special header phrases. Click the links below to explore the different special tags that are supported in this plug-in.
+When you write special pilot abilities (or custom ship abilities) you can use a number or special tags in order to insert x-wing icons or special header phrases. Just write the tag including "\<" and "\>" characters and it will automatically be replaced with the corresponding icon in the card render. Click the link below to explore the different special tags that are supported in this plug-in.
 
 [Icon and header tags](https://hinny.github.io/strange-eons-xwing2/)
 
