@@ -11,3 +11,8 @@ In the "Custom Ship" tab in the Pilot Card user interface you will be able to cr
 In order to enable the Custom Ship tab you must first select "custom" in the ship type drop down menu under "Basic Information"
 
 In order to keep consistency with the official cards, it is recommended that you order the ship actions in descending order according with the action drop down menus (focus action should appear above lock action for instance).
+
+## Creating Custom Factions
+In the "Custom Faction" tab in the Pilot Card user interface you will be able to create your own factions.
+
+In order to enable the Custom Faction tab you must first select "custom" in the faction drop down menu under "Basic Information"
