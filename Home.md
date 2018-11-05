@@ -1,8 +1,5 @@
-[[/images/underconstruction.png|Plug-in and Wiki is under construction!]]
-
 # strange-eons-xwing2
 Welcome to the strange-eons-xwing2 wiki!
-The plug-in and this Wiki is under construction, and not ready to be used yet.
 
 Create custom content for Star Wars: X-wing 2nd Edition by FFG.
 
