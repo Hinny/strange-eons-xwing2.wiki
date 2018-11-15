@@ -1,6 +1,7 @@
 ### Developer Setup
 1. Download and install [Strange Eons 3 (SE3)](http://cgjennings.ca/eons/download/update.html)
-1. Clone this repository (big green button labeled "Clone or download")
+1. Fork this repository
+1. Clone the forked repository (big green button labeled "Clone or download")
 1. Go to the root folder of your local repository and make a copy of the following three files:
    * seproject.template
    * Xwing2/seproject.template
